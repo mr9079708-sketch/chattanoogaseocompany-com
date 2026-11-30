@@ -1,0 +1,236 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-brainerd.html",
+      "destination": "/chattanooga-seo-company-brainerd",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-collegedale.html",
+      "destination": "/chattanooga-seo-company-collegedale",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-downtown-chattanooga.html",
+      "destination": "/chattanooga-seo-company-downtown-chattanooga",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-east-brainerd.html",
+      "destination": "/chattanooga-seo-company-east-brainerd",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-east-ridge.html",
+      "destination": "/chattanooga-seo-company-east-ridge",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-harrison.html",
+      "destination": "/chattanooga-seo-company-harrison",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-hixson.html",
+      "destination": "/chattanooga-seo-company-hixson",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-lookout-valley.html",
+      "destination": "/chattanooga-seo-company-lookout-valley",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-north-shore.html",
+      "destination": "/chattanooga-seo-company-north-shore",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-ooltewah.html",
+      "destination": "/chattanooga-seo-company-ooltewah",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-red-bank.html",
+      "destination": "/chattanooga-seo-company-red-bank",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-signal-mountain.html",
+      "destination": "/chattanooga-seo-company-signal-mountain",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-soddy-daisy.html",
+      "destination": "/chattanooga-seo-company-soddy-daisy",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-southside.html",
+      "destination": "/chattanooga-seo-company-southside",
+      "permanent": true
+    },
+    {
+      "source": "/chattanooga-seo-company-st-elmo.html",
+      "destination": "/chattanooga-seo-company-st-elmo",
+      "permanent": true
+    },
+    {
+      "source": "/competitor-analysis.html",
+      "destination": "/competitor-analysis",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/content-marketing-and-strategy.html",
+      "destination": "/content-marketing-and-strategy",
+      "permanent": true
+    },
+    {
+      "source": "/conversion-rate-optimization-cro.html",
+      "destination": "/conversion-rate-optimization-cro",
+      "permanent": true
+    },
+    {
+      "source": "/google-business-profile-optimization.html",
+      "destination": "/google-business-profile-optimization",
+      "permanent": true
+    },
+    {
+      "source": "/google-maps-seo.html",
+      "destination": "/google-maps-seo",
+      "permanent": true
+    },
+    {
+      "source": "/keyword-research-and-analysis.html",
+      "destination": "/keyword-research-and-analysis",
+      "permanent": true
+    },
+    {
+      "source": "/link-building-services.html",
+      "destination": "/link-building-services",
+      "permanent": true
+    },
+    {
+      "source": "/local-citation.html",
+      "destination": "/local-citation",
+      "permanent": true
+    },
+    {
+      "source": "/local-seo-services.html",
+      "destination": "/local-seo-services",
+      "permanent": true
+    },
+    {
+      "source": "/locations.html",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/mobile-seo-optimization.html",
+      "destination": "/mobile-seo-optimization",
+      "permanent": true
+    },
+    {
+      "source": "/off-page-seo-strategies.html",
+      "destination": "/off-page-seo-strategies",
+      "permanent": true
+    },
+    {
+      "source": "/on-page-seo-optimization.html",
+      "destination": "/on-page-seo-optimization",
+      "permanent": true
+    },
+    {
+      "source": "/pay-per-click-ppc-management.html",
+      "destination": "/pay-per-click-ppc-management",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/reputation-management.html",
+      "destination": "/reputation-management",
+      "permanent": true
+    },
+    {
+      "source": "/search-engine-optimization-seo.html",
+      "destination": "/search-engine-optimization-seo",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consulting-services.html",
+      "destination": "/seo-consulting-services",
+      "permanent": true
+    },
+    {
+      "source": "/seo-copywriting.html",
+      "destination": "/seo-copywriting",
+      "permanent": true
+    },
+    {
+      "source": "/seo-for-e-commerce.html",
+      "destination": "/seo-for-e-commerce",
+      "permanent": true
+    },
+    {
+      "source": "/seo-for-small-businesses.html",
+      "destination": "/seo-for-small-businesses",
+      "permanent": true
+    },
+    {
+      "source": "/seo-training-and-workshops.html",
+      "destination": "/seo-training-and-workshops",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/social-media-optimization.html",
+      "destination": "/social-media-optimization",
+      "permanent": true
+    },
+    {
+      "source": "/technical-seo-audits.html",
+      "destination": "/technical-seo-audits",
+      "permanent": true
+    },
+    {
+      "source": "/website-design-and-development-for-seo.html",
+      "destination": "/website-design-and-development-for-seo",
+      "permanent": true
+    },
+    {
+      "source": "/website-seo-migration.html",
+      "destination": "/website-seo-migration",
+      "permanent": true
+    }
+  ]
+}
